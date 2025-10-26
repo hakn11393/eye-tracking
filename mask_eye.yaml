@@ -1,0 +1,5 @@
+train: C:/Users/s6030/Desktop/Lab/workside/YOLO_text/dataset/mask_eye/train/images
+val: C:/Users/s6030/Desktop/Lab/workside/YOLO_text/dataset/mask_eye/val/images
+
+nc: 1  # 只有眼睛一類
+names: ['eye']

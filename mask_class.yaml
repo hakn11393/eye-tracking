@@ -1,0 +1,5 @@
+train: C:/Users/s6030/Desktop/Lab/workside/YOLO_text/dataset/mask_class/train/images
+val: C:/Users/s6030/Desktop/Lab/workside/YOLO_text/dataset/mask_class/val/images
+
+nc: 2  # 0 = no_mask, 1 = mask
+names: ['no_mask', 'mask']
